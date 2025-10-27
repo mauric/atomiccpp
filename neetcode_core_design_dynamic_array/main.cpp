@@ -9,8 +9,7 @@
 
 #include <iostream>
 #include <stdexcept>
-#include <algoritm> //for std::copy
-
+#include <algorithm> //for std::copy
 
 
 class DynamicArray {
@@ -49,3 +48,9 @@ public:
     }
 };
 
+
+
+int main(){
+    jdfl;ajdksfal
+    return 0;
+}

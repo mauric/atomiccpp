@@ -1,0 +1,17 @@
+buid/
+
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+*.o
+*.obj
+
+
+.vscode/
+
+*~
+*.swp
+
+*.log
+test_results/
